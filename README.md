@@ -1,6 +1,25 @@
 <p align="center"><img src="Resources/HUAN.png" width="128" alt="HUAN 图标"></p>
 <h1 align="center">HUAN</h1>
 <p align="center">在线视频下载工具 · macOS 14+ · Apple Silicon</p>
+<p align="center">
+  <a href="https://github.com/leonjianghao1900/HUAN/releases/download/v2.1/HUAN-2.1.dmg"><img src="https://img.shields.io/badge/下载%20HUAN%20v2.1-DMG-7044BA?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="下载 HUAN v2.1 独立版 DMG" height="40"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/leonjianghao1900/HUAN/releases/download/v2.1/HUAN-2.1.dmg"><strong>直接下载 DMG（约 102 MB）</strong></a> · <a href="https://github.com/leonjianghao1900/HUAN/releases/latest">最新版本与校验值</a>
+</p>
+
+## 安装
+
+适用于搭载 **Apple 芯片**、运行 **macOS 14 或更高版本** 的 Mac。独立版已内置所需组件，无需安装 Homebrew 或 Python。
+
+1. 点击上方按钮，下载并双击打开 `HUAN-2.1.dmg`。
+2. 将 **HUAN** 拖到 **Applications（应用程序）** 文件夹。复制完成后，推出磁盘映像。
+3. 从「应用程序」打开 **HUAN**，粘贴视频链接，选择下载规格并点击「加入下载队列」。
+
+> [!NOTE]
+> v2.1 使用本机临时签名，未经 Apple 公证。macOS 可能会阻止首次打开。请先核对[发布页上的 SHA-256 校验值](https://github.com/leonjianghao1900/HUAN/releases/tag/v2.1)，确认文件来源可信后再决定是否继续。
+
+## 关于 HUAN
 
 HUAN 是用 SwiftUI 和 AppKit 编写的 Mac 应用。粘贴单个视频的播放页链接或媒体直链，选择清晰度、音轨和保存目录，再加入下载队列。应用名取自《山海经》里一目三尾、能作百声的神兽「讙」。
 
