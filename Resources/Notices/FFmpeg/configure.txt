@@ -1,0 +1,31 @@
+./configure \
+  --prefix=/usr/local \
+  --datadir=/usr/local/share/ffmpeg \
+  --disable-shared \
+  --enable-static \
+  --disable-autodetect \
+  --enable-gpl \
+  --enable-libx264 \
+  --enable-libmp3lame \
+  --enable-ffmpeg \
+  --enable-ffprobe \
+  --disable-ffplay \
+  --disable-doc \
+  --disable-debug \
+  --enable-pic \
+  --enable-runtime-cpudetect \
+  --pkg-config-flags=--static \
+  --pkg-config=pkg-config \
+  --cc=clang \
+  --cxx=clang++ \
+  --ar=ar \
+  --ranlib=ranlib \
+  --strip=strip \
+  --nm=nm \
+  --arch=aarch64 \
+  --extra-cflags=-O2\ -fPIC\ -fstack-protector-strong\ -D_FORTIFY_SOURCE=2\ -arch\ arm64\ -mmacosx-version-min=12.0 \
+  --extra-ldflags=-arch\ arm64\ -mmacosx-version-min=12.0\ -Wl\,-dead_strip\,-adhoc_codesign \
+  --extra-libs=-lm \
+  --target-os=darwin \
+  --enable-videotoolbox \
+  --enable-audiotoolbox

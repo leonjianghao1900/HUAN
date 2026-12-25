@@ -1,0 +1,11 @@
+HUAN 2.0.1 invokes the following standalone tools as separate processes.
+yt-dlp macOS 2026.12.12 (PyInstaller executable includes GPLv3+ code)
+https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12
+https://github.com/yt-dlp/yt-dlp/tree/2026.12.12
+Deno v2.9.10 (Apple Silicon)
+https://github.com/denoland/deno/releases/tag/v2.9.10
+https://github.com/denoland/deno/tree/v2.9.10
+FFmpeg and FFprobe 9.0.2, Motrix build 8. Exact source archives, build scripts and dependency lockfiles:
+https://github.com/motrixapp/ffmpeg-static/releases/tag/v9.0.2-motrix.8
+See FFmpeg/LICENSES, LICENSES.json, README.txt and build manifests for notices and provenance.
+This software is based in part on the work of the Independent JPEG Group.

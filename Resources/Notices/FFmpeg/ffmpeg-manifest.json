@@ -1,0 +1,873 @@
+{
+  "controlCommit": "d9ab89ab76541f87a3c638b217db3e34d27c90da",
+  "ffmpegPgpFingerprint": "FCF986EA15E6E293A5644F10B4322F04D67658D8",
+  "ffmpegVersion": "9.0.2",
+  "formalRelease": true,
+  "licenses": {
+    "darwin-arm64": "GPL-2.0-or-later AND LGPL-2.1-or-later AND IJG AND ISC AND MIT AND BSD-1-Clause AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND BSL-1.0",
+    "darwin-x64": "GPL-2.0-or-later AND LGPL-2.1-or-later AND IJG AND ISC AND MIT AND BSD-1-Clause AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND BSL-1.0",
+    "linux-arm64": "GPL-2.0-or-later AND LGPL-2.1-or-later AND IJG AND ISC AND MIT AND BSD-1-Clause AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND BSL-1.0 AND 0BSD AND SunPro AND (GPL-3.0-or-later WITH GCC-exception-3.1)",
+    "linux-x64": "GPL-2.0-or-later AND LGPL-2.1-or-later AND IJG AND ISC AND MIT AND BSD-1-Clause AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND BSL-1.0 AND 0BSD AND SunPro AND (GPL-3.0-or-later WITH GCC-exception-3.1)",
+    "win32-arm64": "GPL-2.0-or-later AND LGPL-2.1-or-later AND IJG AND ISC AND MIT AND BSD-1-Clause AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND BSL-1.0 AND (Apache-2.0 WITH LLVM-exception) AND LicenseRef-MinGW-w64-runtime",
+    "win32-x64": "GPL-2.0-or-later AND LGPL-2.1-or-later AND IJG AND ISC AND MIT AND BSD-1-Clause AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND BSL-1.0 AND (Apache-2.0 WITH LLVM-exception) AND LicenseRef-MinGW-w64-runtime"
+  },
+  "profile": "motrix-full-gpl",
+  "releaseCommit": "d9ab89ab76541f87a3c638b217db3e34d27c90da",
+  "releaseTag": "v9.0.2-motrix.8",
+  "releaseTagObjectSha": "afe80fdb1e28aa276f519341da9586ae54e38b25",
+  "releaseVersion": "9.0.2-motrix.8",
+  "repository": "motrixapp/ffmpeg-static",
+  "schemaVersion": 3,
+  "sourceAssets": [
+    {
+      "name": "ffmpeg-9.0.2-motrix.8-build-scripts.tar.gz",
+      "role": "build-scripts",
+      "sha256": "f867c6724d460a41e71781766c1f6ae80fcc543a0c08d1b9b09d7532339284bc",
+      "size": 167910
+    },
+    {
+      "name": "ffmpeg-9.0.2.tar.xz",
+      "role": "corresponding-source",
+      "sha256": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e",
+      "size": 12040788
+    },
+    {
+      "name": "ffmpeg-9.0.2.tar.xz.asc",
+      "role": "pgp-signature",
+      "sha256": "d617fd94ea354dadd2a8bb16243d37c44e1e9729b06b6ad58fe30bfb0fa943f2",
+      "size": 520
+    },
+    {
+      "name": "ffmpeg-release-signing-key.asc",
+      "role": "pgp-public-key",
+      "sha256": "397b3becedcd5a98769967ff1ff8501ddc89f8368b8f766e4701377d7dbaabe5",
+      "size": 1709
+    },
+    {
+      "name": "fortify-headers-3.0.2.tar.gz",
+      "role": "corresponding-source",
+      "sha256": "a4aab14c56eb00239cbd61ac65b3e778cf29ec82f06116ba343a50552882f587",
+      "size": 16293
+    },
+    {
+      "name": "lame-4.0.tar.gz",
+      "role": "corresponding-source",
+      "sha256": "3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb",
+      "size": 1496810
+    },
+    {
+      "name": "llvm-mingw-0eca5ac93da14a74bc81c249e841356ececc5d95.tar.gz",
+      "role": "corresponding-source",
+      "sha256": "c44ea13d3f4c8631712bfc87c4ed34254cff3422697c1d79cea9f8fa302f6079",
+      "size": 71063
+    },
+    {
+      "name": "llvm-project-85ac560262434c9ccfc0c183ec22d4138ed647fb.tar.gz",
+      "role": "corresponding-source",
+      "sha256": "696ec2cebf5ab5e3528b9487933c8cff77996552589f23fa5fe93d6557174004",
+      "size": 277679409
+    },
+    {
+      "name": "musl-1.2.6.tar.gz",
+      "role": "corresponding-source",
+      "sha256": "d585fd3b613c66151fc3249e8ed44f77020cb5e6c1e635a616d3f9f82460512a",
+      "size": 1082499
+    },
+    {
+      "name": "nasm-3.02.tar.xz",
+      "role": "corresponding-source",
+      "sha256": "87336eba53b4acfe917424ab5d500d2b0054d9f5148d35c2273ccf2cfb712f0d",
+      "size": 1531636
+    },
+    {
+      "name": "sources.env",
+      "role": "source-lock",
+      "sha256": "b3ac51dbf3dc8ec472b6a4404fc5fc9d77013fc0480114aeea8ea196214cf630",
+      "size": 6371
+    },
+    {
+      "name": "x264-0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee.tar.bz2",
+      "role": "corresponding-source",
+      "sha256": "f05c59f2e83d494c36307025dca2d3afc6b4d185f3a3453d06cc4fecd7094057",
+      "size": 848652
+    }
+  ],
+  "targets": [
+    {
+      "arch": "arm64",
+      "archive": "ffmpeg-9.0.2-motrix.8-darwin-arm64.zip",
+      "archiveSha256": "cf1d84e0f29bae63be7df6aa3868b4b043cc7a03dc87cc8bad16a8def8cd1d25",
+      "archiveSize": 22670581,
+      "binaryPath": "ffmpeg",
+      "binarySha256": "4bc03cb9a2f623bf4f2ec2a4f611221fc647b2e04b25a8d03f54f7bb49796581",
+      "buildInfoSha256": "e88ad20269164a412b63a82e97a9b069ca5bea479c26eb51c3c2e2be195a83ca",
+      "configureSha256": "21dd01d8ff54f85fe95dae7874cd11d7acfe173901299a48f54a1fa225cc109f",
+      "dependencies": [],
+      "ffmpegVersion": "9.0.2",
+      "ffprobePath": "ffprobe",
+      "ffprobeSha256": "7639d4b8fff700973f1a2dc2ed9a980e18b0300a61f93f8e6c7aa730dacab665",
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later AND IJG AND ISC AND MIT AND BSD-1-Clause AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND BSL-1.0",
+      "licenseFiles": [
+        {
+          "component": "FFmpeg",
+          "documentLicense": "GPL-2.0-only",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-COPYING.GPLv2",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "component": "FFmpeg",
+          "documentLicense": "GPL-3.0-only",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-COPYING.GPLv3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "component": "FFmpeg/LAME LGPL-2.1-covered code",
+          "documentLicense": "LGPL-2.1-only",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/FFmpeg-COPYING.LGPLv2.1",
+          "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30"
+        },
+        {
+          "component": "FFmpeg IJG-derived code",
+          "documentLicense": "IJG",
+          "effectiveComponentLicense": "IJG",
+          "path": "LICENSES/FFmpeg-IJG-NOTICE.txt",
+          "sha256": "dc4b59077abdd54f6bb78a1cccf5287379e56a07b43f71bde6f2fa40bfde4c76"
+        },
+        {
+          "component": "FFmpeg",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-LICENSE.md",
+          "sha256": "2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af"
+        },
+        {
+          "component": "LAME",
+          "documentLicense": "LGPL-2.0-only",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/LAME-COPYING",
+          "sha256": "e64f9c5a18f56828c10a575df13ade641aa3af4512a7afe6c411256943b57aaf"
+        },
+        {
+          "component": "LAME",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/LAME-LICENSE",
+          "sha256": "5c1f8d44f1eacbea3e1c31ff6ee11a4e1690ccbed4ee4af16de3b6eb61dc69a8"
+        },
+        {
+          "component": "Locked upstream source-tree notices",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/THIRD-PARTY-NOTICES.txt",
+          "sha256": "e9e78e757a9f33e38c23107194fb86a868b5e095690d1b340852033d16a79065"
+        },
+        {
+          "component": "x264",
+          "documentLicense": "GPL-2.0-only",
+          "effectiveComponentLicense": "GPL-2.0-or-later",
+          "path": "LICENSES/x264-COPYING",
+          "sha256": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670"
+        }
+      ],
+      "licensesSha256": "77f42e5c51ff712cd8ddbf9172661bbbbd9b9b20e8479ccf6c55b5e15e7e4da8",
+      "minimumOs": {
+        "name": "macos",
+        "version": "12.0"
+      },
+      "platform": "darwin",
+      "releaseVersion": "9.0.2-motrix.8",
+      "schemaVersion": 2,
+      "signing": {
+        "binaries": {
+          "ffmpeg": {
+            "cdHash": "9cac1264ab74b5aa335b689575b34397f5f274ac",
+            "hardenedRuntime": true,
+            "sha256": "4bc03cb9a2f623bf4f2ec2a4f611221fc647b2e04b25a8d03f54f7bb49796581",
+            "timestamp": "2026-10-01T16:18:51Z"
+          },
+          "ffprobe": {
+            "cdHash": "c5a76b9dedded33d82e0a6e1fc72d809b96be313",
+            "hardenedRuntime": true,
+            "sha256": "7639d4b8fff700973f1a2dc2ed9a980e18b0300a61f93f8e6c7aa730dacab665",
+            "timestamp": "2026-10-01T16:18:51Z"
+          }
+        },
+        "identity": {
+          "certificateSha256": "2407e0fae276c94bfff07ca60d4e43dd5265004aba41cd48efdc59207c2e8be9",
+          "subject": "Developer ID Application: Xian Gen Wu (7VMB56CA56)",
+          "teamId": "7VMB56CA56"
+        },
+        "kind": "apple-developer-id",
+        "notarization": {
+          "developerLog": {
+            "name": "ffmpeg-9.0.2-motrix.8-darwin-arm64.notarization-log.json",
+            "sha256": "7c321aadcc8c2f8715d69a142be762e8e182bde22d2a8f1ca7e9598e0fa08f11",
+            "size": 786
+          },
+          "status": "Accepted",
+          "submissionId": "61724dab-0912-48ff-aa15-8d524c04d483",
+          "submissionResultSha256": "2ee759f9fbb4c77e2e768262e9ec65869774ba232afcbfe87ac09c0a088809d5"
+        },
+        "platform": "darwin",
+        "schemaVersion": 3,
+        "target": "darwin-arm64"
+      },
+      "signingEvidenceSha256": "f4e24b1a906bc4f0baabfd8a6664d8aece71827dee65e297bc64bf88078adfa1",
+      "sourceDateEpoch": 1789699562,
+      "target": "darwin-arm64"
+    },
+    {
+      "arch": "x64",
+      "archive": "ffmpeg-9.0.2-motrix.8-darwin-x64.zip",
+      "archiveSha256": "28b7caf300933b0826745dd12ffd2737f563f44b6f31b8a73b8a6e504a94f8fa",
+      "archiveSize": 25258975,
+      "binaryPath": "ffmpeg",
+      "binarySha256": "0a8eecb4791ea1d1d65bf009f4eade82c981864deab7f79492db307420b50f6e",
+      "buildInfoSha256": "365c54a0604b40987e7c35a89329de075fcb4411a07b1b633b43690e93630653",
+      "configureSha256": "afba33bdf251e8734a686655aa544f10ea2a85ec76646aed5bb83ace07fec71b",
+      "dependencies": [],
+      "ffmpegVersion": "9.0.2",
+      "ffprobePath": "ffprobe",
+      "ffprobeSha256": "67a5e20bf04b331427542ab5c5d217b9a30de16a30d486cdb500c1ec47260bf2",
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later AND IJG AND ISC AND MIT AND BSD-1-Clause AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND BSL-1.0",
+      "licenseFiles": [
+        {
+          "component": "FFmpeg",
+          "documentLicense": "GPL-2.0-only",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-COPYING.GPLv2",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "component": "FFmpeg",
+          "documentLicense": "GPL-3.0-only",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-COPYING.GPLv3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "component": "FFmpeg/LAME LGPL-2.1-covered code",
+          "documentLicense": "LGPL-2.1-only",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/FFmpeg-COPYING.LGPLv2.1",
+          "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30"
+        },
+        {
+          "component": "FFmpeg IJG-derived code",
+          "documentLicense": "IJG",
+          "effectiveComponentLicense": "IJG",
+          "path": "LICENSES/FFmpeg-IJG-NOTICE.txt",
+          "sha256": "dc4b59077abdd54f6bb78a1cccf5287379e56a07b43f71bde6f2fa40bfde4c76"
+        },
+        {
+          "component": "FFmpeg",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-LICENSE.md",
+          "sha256": "2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af"
+        },
+        {
+          "component": "LAME",
+          "documentLicense": "LGPL-2.0-only",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/LAME-COPYING",
+          "sha256": "e64f9c5a18f56828c10a575df13ade641aa3af4512a7afe6c411256943b57aaf"
+        },
+        {
+          "component": "LAME",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/LAME-LICENSE",
+          "sha256": "5c1f8d44f1eacbea3e1c31ff6ee11a4e1690ccbed4ee4af16de3b6eb61dc69a8"
+        },
+        {
+          "component": "Locked upstream source-tree notices",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/THIRD-PARTY-NOTICES.txt",
+          "sha256": "e9e78e757a9f33e38c23107194fb86a868b5e095690d1b340852033d16a79065"
+        },
+        {
+          "component": "x264",
+          "documentLicense": "GPL-2.0-only",
+          "effectiveComponentLicense": "GPL-2.0-or-later",
+          "path": "LICENSES/x264-COPYING",
+          "sha256": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670"
+        },
+        {
+          "component": "x264 x86 assembly helper",
+          "documentLicense": "ISC",
+          "effectiveComponentLicense": "ISC",
+          "path": "LICENSES/x264-x86inc-ISC.txt",
+          "sha256": "f2df44bcc94dbbe7d2cc989d95d731948e5af5f0e4038c89d6346d962dccb42a"
+        }
+      ],
+      "licensesSha256": "0486a3fbf52f83f90cb979a4a2102a708bc3d9cd9019f8dea8ee027f6fa19717",
+      "minimumOs": {
+        "name": "macos",
+        "version": "12.0"
+      },
+      "platform": "darwin",
+      "releaseVersion": "9.0.2-motrix.8",
+      "schemaVersion": 2,
+      "signing": {
+        "binaries": {
+          "ffmpeg": {
+            "cdHash": "8cf732095cbfe8b49305269a705ff99384e2f793",
+            "hardenedRuntime": true,
+            "sha256": "0a8eecb4791ea1d1d65bf009f4eade82c981864deab7f79492db307420b50f6e",
+            "timestamp": "2026-10-01T16:19:04Z"
+          },
+          "ffprobe": {
+            "cdHash": "17167fbbb49adf11d8b8c24ffcf87cf8a4cc1892",
+            "hardenedRuntime": true,
+            "sha256": "67a5e20bf04b331427542ab5c5d217b9a30de16a30d486cdb500c1ec47260bf2",
+            "timestamp": "2026-10-01T16:19:05Z"
+          }
+        },
+        "identity": {
+          "certificateSha256": "2407e0fae276c94bfff07ca60d4e43dd5265004aba41cd48efdc59207c2e8be9",
+          "subject": "Developer ID Application: Xian Gen Wu (7VMB56CA56)",
+          "teamId": "7VMB56CA56"
+        },
+        "kind": "apple-developer-id",
+        "notarization": {
+          "developerLog": {
+            "name": "ffmpeg-9.0.2-motrix.8-darwin-x64.notarization-log.json",
+            "sha256": "89bd0bb256bd640f12f5686096746a786ae7b5c8f210c4f92c2dffd69940feba",
+            "size": 782
+          },
+          "status": "Accepted",
+          "submissionId": "76f78fa3-d721-492e-9649-cda24a5e84de",
+          "submissionResultSha256": "4293a5fe78cb453017c06b2ac59df18941a7cf69a47aba740ac2faff96ddfbac"
+        },
+        "platform": "darwin",
+        "schemaVersion": 3,
+        "target": "darwin-x64"
+      },
+      "signingEvidenceSha256": "7e382b441af8d8fe2ed49f1cc3fb798a6f0a529404300ed39ede0439a8a9d0be",
+      "sourceDateEpoch": 1789699562,
+      "target": "darwin-x64"
+    },
+    {
+      "arch": "arm64",
+      "archive": "ffmpeg-9.0.2-motrix.8-linux-arm64.tar.gz",
+      "archiveSha256": "960e9c1681d4e4a237cfb36f7c66e59bdd77d9ae2495412eab55799dc64edf55",
+      "archiveSize": 22960043,
+      "binaryPath": "ffmpeg",
+      "binarySha256": "f0a761473d0505a3f7fb3b693f114e33a9dc74829a728e28178cd8249b017802",
+      "buildInfoSha256": "1aabaa84721b9c91e6c364818d910f222b53b1c60c515553432dad1bb80cfae4",
+      "configureSha256": "d3232a7815e0eea592a3dd9eef671c40ee4db1afa77ec50f72bf1b69b0e37587",
+      "dependencies": [
+        {
+          "license": "0BSD",
+          "name": "fortify-headers",
+          "relationship": "header-inline",
+          "version": "e7c86620bb0c0f8b868d3e4c8dcdebeeffb99631"
+        },
+        {
+          "license": "GPL-3.0-or-later WITH GCC-exception-3.1",
+          "name": "gcc-runtime",
+          "relationship": "static-link",
+          "version": "11.4.0"
+        },
+        {
+          "license": "MIT AND SunPro",
+          "name": "musl",
+          "relationship": "static-link",
+          "version": "1.2.6"
+        }
+      ],
+      "ffmpegVersion": "9.0.2",
+      "ffprobePath": "ffprobe",
+      "ffprobeSha256": "f34c4536e1ff6d22f2f67cfac881202111a010b0d69d6937ea674e35dc83dcc2",
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later AND IJG AND ISC AND MIT AND BSD-1-Clause AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND BSL-1.0 AND 0BSD AND SunPro AND (GPL-3.0-or-later WITH GCC-exception-3.1)",
+      "licenseFiles": [
+        {
+          "component": "FFmpeg",
+          "documentLicense": "GPL-2.0-only",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-COPYING.GPLv2",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "component": "FFmpeg",
+          "documentLicense": "GPL-3.0-only",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-COPYING.GPLv3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "component": "FFmpeg/LAME LGPL-2.1-covered code",
+          "documentLicense": "LGPL-2.1-only",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/FFmpeg-COPYING.LGPLv2.1",
+          "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30"
+        },
+        {
+          "component": "FFmpeg IJG-derived code",
+          "documentLicense": "IJG",
+          "effectiveComponentLicense": "IJG",
+          "path": "LICENSES/FFmpeg-IJG-NOTICE.txt",
+          "sha256": "dc4b59077abdd54f6bb78a1cccf5287379e56a07b43f71bde6f2fa40bfde4c76"
+        },
+        {
+          "component": "FFmpeg",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-LICENSE.md",
+          "sha256": "2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af"
+        },
+        {
+          "component": "gcc-runtime",
+          "documentLicense": "GPL-3.0-or-later WITH GCC-exception-3.1",
+          "effectiveComponentLicense": "GPL-3.0-or-later WITH GCC-exception-3.1",
+          "path": "LICENSES/GCC-RUNTIME-LIBRARY-EXCEPTION.txt",
+          "sha256": "28e85c5aa4af9b4f1dfe6b4817aa3eefb3eaaee7fd735045016f29ccf50276a1"
+        },
+        {
+          "component": "LAME",
+          "documentLicense": "LGPL-2.0-only",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/LAME-COPYING",
+          "sha256": "e64f9c5a18f56828c10a575df13ade641aa3af4512a7afe6c411256943b57aaf"
+        },
+        {
+          "component": "LAME",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/LAME-LICENSE",
+          "sha256": "5c1f8d44f1eacbea3e1c31ff6ee11a4e1690ccbed4ee4af16de3b6eb61dc69a8"
+        },
+        {
+          "component": "Locked upstream source-tree notices",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/THIRD-PARTY-NOTICES.txt",
+          "sha256": "e9e78e757a9f33e38c23107194fb86a868b5e095690d1b340852033d16a79065"
+        },
+        {
+          "component": "fortify-headers",
+          "documentLicense": "0BSD",
+          "effectiveComponentLicense": "0BSD",
+          "path": "LICENSES/fortify-headers-LICENSE",
+          "sha256": "f9c890cf570f24fefbe1605a073b430630b0ff63e8d9fc53591bb5528120d424"
+        },
+        {
+          "component": "musl",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "MIT AND SunPro",
+          "path": "LICENSES/musl-COPYRIGHT",
+          "sha256": "b870108ec5e7790e9f9919064f1b9421d62d5f9b0e6c230c6adf7ea2da62e97b"
+        },
+        {
+          "component": "x264",
+          "documentLicense": "GPL-2.0-only",
+          "effectiveComponentLicense": "GPL-2.0-or-later",
+          "path": "LICENSES/x264-COPYING",
+          "sha256": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670"
+        }
+      ],
+      "licensesSha256": "0fbd8c993a3bdbb4dfc2434f78cd5d548d2af8c9c7cce17d6b9a22fa8eb24abc",
+      "minimumOs": {
+        "name": "linux",
+        "version": "3.7.0"
+      },
+      "platform": "linux",
+      "releaseVersion": "9.0.2-motrix.8",
+      "schemaVersion": 2,
+      "signing": null,
+      "signingEvidenceSha256": null,
+      "sourceDateEpoch": 1789699562,
+      "target": "linux-arm64"
+    },
+    {
+      "arch": "x64",
+      "archive": "ffmpeg-9.0.2-motrix.8-linux-x64.tar.gz",
+      "archiveSha256": "7d204347545f7082d9f82ed64046642b93311fc42bc1300b9d1fe34d1b556a7e",
+      "archiveSize": 23543649,
+      "binaryPath": "ffmpeg",
+      "binarySha256": "94c3978ff7c3d3ad3489d430036ac36313adc24d3a3821e9a28e4fe296dfe0ae",
+      "buildInfoSha256": "2c15c0fefc4dd5a1f790dca05296fdfd627ccd2b251623d64af6c7856e024fc9",
+      "configureSha256": "1ad38eecf923e894fbf8c7fcf86bc1e3b279555f194b338686df1076117790fe",
+      "dependencies": [
+        {
+          "license": "0BSD",
+          "name": "fortify-headers",
+          "relationship": "header-inline",
+          "version": "e7c86620bb0c0f8b868d3e4c8dcdebeeffb99631"
+        },
+        {
+          "license": "GPL-3.0-or-later WITH GCC-exception-3.1",
+          "name": "gcc-runtime",
+          "relationship": "static-link",
+          "version": "11.4.0"
+        },
+        {
+          "license": "MIT AND SunPro",
+          "name": "musl",
+          "relationship": "static-link",
+          "version": "1.2.6"
+        }
+      ],
+      "ffmpegVersion": "9.0.2",
+      "ffprobePath": "ffprobe",
+      "ffprobeSha256": "ff5f9afa04f19a222c9162d6c35905b3fa3b6f32e7443feeb831045336de1ef9",
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later AND IJG AND ISC AND MIT AND BSD-1-Clause AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND BSL-1.0 AND 0BSD AND SunPro AND (GPL-3.0-or-later WITH GCC-exception-3.1)",
+      "licenseFiles": [
+        {
+          "component": "FFmpeg",
+          "documentLicense": "GPL-2.0-only",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-COPYING.GPLv2",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "component": "FFmpeg",
+          "documentLicense": "GPL-3.0-only",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-COPYING.GPLv3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "component": "FFmpeg/LAME LGPL-2.1-covered code",
+          "documentLicense": "LGPL-2.1-only",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/FFmpeg-COPYING.LGPLv2.1",
+          "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30"
+        },
+        {
+          "component": "FFmpeg IJG-derived code",
+          "documentLicense": "IJG",
+          "effectiveComponentLicense": "IJG",
+          "path": "LICENSES/FFmpeg-IJG-NOTICE.txt",
+          "sha256": "dc4b59077abdd54f6bb78a1cccf5287379e56a07b43f71bde6f2fa40bfde4c76"
+        },
+        {
+          "component": "FFmpeg",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-LICENSE.md",
+          "sha256": "2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af"
+        },
+        {
+          "component": "gcc-runtime",
+          "documentLicense": "GPL-3.0-or-later WITH GCC-exception-3.1",
+          "effectiveComponentLicense": "GPL-3.0-or-later WITH GCC-exception-3.1",
+          "path": "LICENSES/GCC-RUNTIME-LIBRARY-EXCEPTION.txt",
+          "sha256": "28e85c5aa4af9b4f1dfe6b4817aa3eefb3eaaee7fd735045016f29ccf50276a1"
+        },
+        {
+          "component": "LAME",
+          "documentLicense": "LGPL-2.0-only",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/LAME-COPYING",
+          "sha256": "e64f9c5a18f56828c10a575df13ade641aa3af4512a7afe6c411256943b57aaf"
+        },
+        {
+          "component": "LAME",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/LAME-LICENSE",
+          "sha256": "5c1f8d44f1eacbea3e1c31ff6ee11a4e1690ccbed4ee4af16de3b6eb61dc69a8"
+        },
+        {
+          "component": "Locked upstream source-tree notices",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/THIRD-PARTY-NOTICES.txt",
+          "sha256": "e9e78e757a9f33e38c23107194fb86a868b5e095690d1b340852033d16a79065"
+        },
+        {
+          "component": "fortify-headers",
+          "documentLicense": "0BSD",
+          "effectiveComponentLicense": "0BSD",
+          "path": "LICENSES/fortify-headers-LICENSE",
+          "sha256": "f9c890cf570f24fefbe1605a073b430630b0ff63e8d9fc53591bb5528120d424"
+        },
+        {
+          "component": "musl",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "MIT AND SunPro",
+          "path": "LICENSES/musl-COPYRIGHT",
+          "sha256": "b870108ec5e7790e9f9919064f1b9421d62d5f9b0e6c230c6adf7ea2da62e97b"
+        },
+        {
+          "component": "x264",
+          "documentLicense": "GPL-2.0-only",
+          "effectiveComponentLicense": "GPL-2.0-or-later",
+          "path": "LICENSES/x264-COPYING",
+          "sha256": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670"
+        },
+        {
+          "component": "x264 x86 assembly helper",
+          "documentLicense": "ISC",
+          "effectiveComponentLicense": "ISC",
+          "path": "LICENSES/x264-x86inc-ISC.txt",
+          "sha256": "f2df44bcc94dbbe7d2cc989d95d731948e5af5f0e4038c89d6346d962dccb42a"
+        }
+      ],
+      "licensesSha256": "bfdedbd60944cc9dd935b9c9de08ccab15b7afe00550a1830d8c53386d747d1a",
+      "minimumOs": {
+        "name": "linux",
+        "version": "2.6.39"
+      },
+      "platform": "linux",
+      "releaseVersion": "9.0.2-motrix.8",
+      "schemaVersion": 2,
+      "signing": null,
+      "signingEvidenceSha256": null,
+      "sourceDateEpoch": 1789699562,
+      "target": "linux-x64"
+    },
+    {
+      "arch": "arm64",
+      "archive": "ffmpeg-9.0.2-motrix.8-win32-arm64.zip",
+      "archiveSha256": "e468cff669637b7738c70ca810243d8c124c160ceea8b1bbbd33e433bc98aa1d",
+      "archiveSize": 23025094,
+      "binaryPath": "ffmpeg.exe",
+      "binarySha256": "d4c2ca9054e6bf27e17b044e2ba58c3d295fc6893cbfb154c47fdf85c689bc32",
+      "buildInfoSha256": "bb0baa7680f65ad2f6d114c1ba322fb24bcfdb83e01ae732f1ca5bb2e78137b7",
+      "configureSha256": "8b6e4101f436d1a1ceb308b8d5a300d3ade5f0b2cca7e7ea87639abe30aeed4f",
+      "dependencies": [
+        {
+          "license": "Apache-2.0 WITH LLVM-exception",
+          "name": "llvm-compiler-rt",
+          "relationship": "static-link",
+          "version": "23.1.2"
+        },
+        {
+          "license": "LicenseRef-MinGW-w64-runtime",
+          "name": "mingw-w64-runtime",
+          "relationship": "static-link",
+          "version": "15.0.0-alpha"
+        }
+      ],
+      "ffmpegVersion": "9.0.2",
+      "ffprobePath": "ffprobe.exe",
+      "ffprobeSha256": "3d47472a1efd6419433422be4dcd7b58477581f629a3c43a45a8f626b221bce1",
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later AND IJG AND ISC AND MIT AND BSD-1-Clause AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND BSL-1.0 AND (Apache-2.0 WITH LLVM-exception) AND LicenseRef-MinGW-w64-runtime",
+      "licenseFiles": [
+        {
+          "component": "FFmpeg",
+          "documentLicense": "GPL-2.0-only",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-COPYING.GPLv2",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "component": "FFmpeg",
+          "documentLicense": "GPL-3.0-only",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-COPYING.GPLv3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "component": "FFmpeg/LAME LGPL-2.1-covered code",
+          "documentLicense": "LGPL-2.1-only",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/FFmpeg-COPYING.LGPLv2.1",
+          "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30"
+        },
+        {
+          "component": "FFmpeg IJG-derived code",
+          "documentLicense": "IJG",
+          "effectiveComponentLicense": "IJG",
+          "path": "LICENSES/FFmpeg-IJG-NOTICE.txt",
+          "sha256": "dc4b59077abdd54f6bb78a1cccf5287379e56a07b43f71bde6f2fa40bfde4c76"
+        },
+        {
+          "component": "FFmpeg",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-LICENSE.md",
+          "sha256": "2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af"
+        },
+        {
+          "component": "LAME",
+          "documentLicense": "LGPL-2.0-only",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/LAME-COPYING",
+          "sha256": "e64f9c5a18f56828c10a575df13ade641aa3af4512a7afe6c411256943b57aaf"
+        },
+        {
+          "component": "LAME",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/LAME-LICENSE",
+          "sha256": "5c1f8d44f1eacbea3e1c31ff6ee11a4e1690ccbed4ee4af16de3b6eb61dc69a8"
+        },
+        {
+          "component": "llvm-compiler-rt",
+          "documentLicense": "Apache-2.0 WITH LLVM-exception",
+          "effectiveComponentLicense": "Apache-2.0 WITH LLVM-exception",
+          "path": "LICENSES/LLVM-LICENSE.TXT",
+          "sha256": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee"
+        },
+        {
+          "component": "mingw-w64-runtime",
+          "documentLicense": "LicenseRef-MinGW-w64-runtime",
+          "effectiveComponentLicense": "LicenseRef-MinGW-w64-runtime",
+          "path": "LICENSES/MinGW-w64-runtime-COPYING.txt",
+          "sha256": "1db8da07b436c68833c0673ffee3d9fcb2526047f3820b81661865dfedc79a1f"
+        },
+        {
+          "component": "Locked upstream source-tree notices",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/THIRD-PARTY-NOTICES.txt",
+          "sha256": "e9e78e757a9f33e38c23107194fb86a868b5e095690d1b340852033d16a79065"
+        },
+        {
+          "component": "x264",
+          "documentLicense": "GPL-2.0-only",
+          "effectiveComponentLicense": "GPL-2.0-or-later",
+          "path": "LICENSES/x264-COPYING",
+          "sha256": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670"
+        }
+      ],
+      "licensesSha256": "812aeb227e295f5288c1de914a17820acffc5ed6f65b41b29e73e5e3004d9873",
+      "minimumOs": {
+        "name": "windows",
+        "version": "10.0"
+      },
+      "platform": "win32",
+      "releaseVersion": "9.0.2-motrix.8",
+      "schemaVersion": 2,
+      "signing": null,
+      "signingEvidenceSha256": null,
+      "sourceDateEpoch": 1789699562,
+      "target": "win32-arm64"
+    },
+    {
+      "arch": "x64",
+      "archive": "ffmpeg-9.0.2-motrix.8-win32-x64.zip",
+      "archiveSha256": "d9b89228c45fa40731dcfa5cc2358bff38df06339e89643380af1eb20ce42535",
+      "archiveSize": 25543913,
+      "binaryPath": "ffmpeg.exe",
+      "binarySha256": "6eb58db62870ad65c5d764d715e6465a94055ad995739f4c652aee43e7cf7c58",
+      "buildInfoSha256": "fa02288966e5b3e0d1e19e52b5c6516784cdc6f3828e3f00aaa34f3dc5bbf4fb",
+      "configureSha256": "fb0fc851964010bf7453a0eaf757edec869900c8b2e1cf52628608dbed86b628",
+      "dependencies": [
+        {
+          "license": "Apache-2.0 WITH LLVM-exception",
+          "name": "llvm-compiler-rt",
+          "relationship": "static-link",
+          "version": "23.1.2"
+        },
+        {
+          "license": "LicenseRef-MinGW-w64-runtime",
+          "name": "mingw-w64-runtime",
+          "relationship": "static-link",
+          "version": "15.0.0-alpha"
+        }
+      ],
+      "ffmpegVersion": "9.0.2",
+      "ffprobePath": "ffprobe.exe",
+      "ffprobeSha256": "3bb050d8e0e1b1dc1c8171b06a9fde3b04483316fcb7309d22b37d4808e0df54",
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later AND IJG AND ISC AND MIT AND BSD-1-Clause AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND BSL-1.0 AND (Apache-2.0 WITH LLVM-exception) AND LicenseRef-MinGW-w64-runtime",
+      "licenseFiles": [
+        {
+          "component": "FFmpeg",
+          "documentLicense": "GPL-2.0-only",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-COPYING.GPLv2",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "component": "FFmpeg",
+          "documentLicense": "GPL-3.0-only",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-COPYING.GPLv3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "component": "FFmpeg/LAME LGPL-2.1-covered code",
+          "documentLicense": "LGPL-2.1-only",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/FFmpeg-COPYING.LGPLv2.1",
+          "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30"
+        },
+        {
+          "component": "FFmpeg IJG-derived code",
+          "documentLicense": "IJG",
+          "effectiveComponentLicense": "IJG",
+          "path": "LICENSES/FFmpeg-IJG-NOTICE.txt",
+          "sha256": "dc4b59077abdd54f6bb78a1cccf5287379e56a07b43f71bde6f2fa40bfde4c76"
+        },
+        {
+          "component": "FFmpeg",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/FFmpeg-LICENSE.md",
+          "sha256": "2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af"
+        },
+        {
+          "component": "LAME",
+          "documentLicense": "LGPL-2.0-only",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/LAME-COPYING",
+          "sha256": "e64f9c5a18f56828c10a575df13ade641aa3af4512a7afe6c411256943b57aaf"
+        },
+        {
+          "component": "LAME",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "LGPL-2.1-or-later",
+          "path": "LICENSES/LAME-LICENSE",
+          "sha256": "5c1f8d44f1eacbea3e1c31ff6ee11a4e1690ccbed4ee4af16de3b6eb61dc69a8"
+        },
+        {
+          "component": "llvm-compiler-rt",
+          "documentLicense": "Apache-2.0 WITH LLVM-exception",
+          "effectiveComponentLicense": "Apache-2.0 WITH LLVM-exception",
+          "path": "LICENSES/LLVM-LICENSE.TXT",
+          "sha256": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee"
+        },
+        {
+          "component": "mingw-w64-runtime",
+          "documentLicense": "LicenseRef-MinGW-w64-runtime",
+          "effectiveComponentLicense": "LicenseRef-MinGW-w64-runtime",
+          "path": "LICENSES/MinGW-w64-runtime-COPYING.txt",
+          "sha256": "1db8da07b436c68833c0673ffee3d9fcb2526047f3820b81661865dfedc79a1f"
+        },
+        {
+          "component": "Locked upstream source-tree notices",
+          "documentLicense": "NOASSERTION",
+          "effectiveComponentLicense": "NOASSERTION",
+          "path": "LICENSES/THIRD-PARTY-NOTICES.txt",
+          "sha256": "e9e78e757a9f33e38c23107194fb86a868b5e095690d1b340852033d16a79065"
+        },
+        {
+          "component": "x264",
+          "documentLicense": "GPL-2.0-only",
+          "effectiveComponentLicense": "GPL-2.0-or-later",
+          "path": "LICENSES/x264-COPYING",
+          "sha256": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670"
+        },
+        {
+          "component": "x264 x86 assembly helper",
+          "documentLicense": "ISC",
+          "effectiveComponentLicense": "ISC",
+          "path": "LICENSES/x264-x86inc-ISC.txt",
+          "sha256": "f2df44bcc94dbbe7d2cc989d95d731948e5af5f0e4038c89d6346d962dccb42a"
+        }
+      ],
+      "licensesSha256": "eb1d1f6561db15eb2900074bc7fe1978042b74c973f81632c3afbea7fec4be71",
+      "minimumOs": {
+        "name": "windows",
+        "version": "10.0"
+      },
+      "platform": "win32",
+      "releaseVersion": "9.0.2-motrix.8",
+      "schemaVersion": 2,
+      "signing": null,
+      "signingEvidenceSha256": null,
+      "sourceDateEpoch": 1789699562,
+      "target": "win32-x64"
+    }
+  ],
+  "windowsTrust": "motrix-ed25519"
+}
